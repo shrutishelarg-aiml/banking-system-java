@@ -1,16 +1,3 @@
-Conversation opened. 1 read message.
-
-Skip to content
-Using Mahatma Education Society Mail with screen readers
-in:sent 
-
-43 of 94
-(no subject)
-
-1801 - SHRUTI SHELAR <shrutis25aiml@student.mes.ac.in>
-Wed, Dec 24, 2025, 2:09 PM
-to anushree25aiml
-
 import java.util.*;
 
 // BankAccount class
